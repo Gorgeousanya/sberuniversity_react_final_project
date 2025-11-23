@@ -1,4 +1,4 @@
-export interface SignUpFormValues {
+export interface FormValues {
 	email: string;
 	password: string;
 }

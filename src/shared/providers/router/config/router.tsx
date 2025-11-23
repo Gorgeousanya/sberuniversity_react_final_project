@@ -5,7 +5,7 @@ import { ProductPage } from '../../../../pages/ProductPage';
 import { NotFoundPage } from '../../../../pages/NotFoundPage';
 import { ProfilePage } from '../../../../pages/ProfilePage';
 import { FavoritesPage } from '../../../../pages/FavoritesPage';
-import { App } from '../../../../app';
+import { App } from '../../../../app/App';
 import { SignUpPage } from '../../../../pages/SignUpPage';
 import { SignInPage } from '../../../../pages/SignInPage';
 import { CartPage } from '../../../../pages/CartPage';

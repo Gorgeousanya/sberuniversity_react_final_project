@@ -8,7 +8,6 @@ import {
 	useDeleteLikeProductMutation,
 	IErrorResponse,
 } from '../../../store/api/productsApi';
-import { toast } from 'react-toastify';
 
 type TLikeButtonProps = {
 	product: Product;
@@ -24,7 +23,6 @@ export const LikeButton = ({ product }: TLikeButtonProps) => {
 
 	const toggleLike = async () => {
 		if (!accessToken) {
-			toast.warning('Вы не авторизованы');
 			return;
 		}
 		let response;
@@ -36,7 +34,7 @@ export const LikeButton = ({ product }: TLikeButtonProps) => {
 
 		if (response.error) {
 			const error = response.error as IErrorResponse;
-			toast.error(error.data.message);
+			console.log(error);
 		}
 	};
 
